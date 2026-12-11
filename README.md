@@ -55,4 +55,4 @@ Vanilla HTML/CSS/JavaScript ES modules, Node's built-in test runner, GitHub Acti
 
 ## Deployment status
 
-The static site is deployed via the GitHub Actions Pages workflow after unit tests and the production build pass. Deployment status and the verified public URL are available under the repository's Actions and Settings / Pages sections. Initial setup requires selecting GitHub Actions as the Pages source.
+The live public site is deployed at **https://arazvera-technologies.github.io/arazvera-workflow-studio/** through the GitHub Actions Pages workflow. On pushes to `main`, the workflow runs `node --test`, builds the static site, verifies required build artifacts and then deploys GitHub Pages. The current public deployment has been verified. If you fork this repository, select **GitHub Actions** as the Pages source in the fork's Settings / Pages; this setup step is not required for the ARAZVERA deployment.
